@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Chef's Voice Assistant",
+  "version": "1.0",
+  "description": "Voice-powered AI stocktake assistant designed for Kitchen Staff.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.stocktake-online.com/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open Chef's Assistant",
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.stocktake-online.com/*", "<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ]
+}

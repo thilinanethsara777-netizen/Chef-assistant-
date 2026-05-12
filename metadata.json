@@ -1,0 +1,8 @@
+{
+  "name": "Voice Inventory Assistant",
+  "description": "A Voice-Powered Inventory Assistant with Sinhala/English support, Cyberpunk aesthetic, and Gemini AI for item extraction.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
